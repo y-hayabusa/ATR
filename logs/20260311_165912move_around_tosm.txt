@@ -1,0 +1,253 @@
+wait_pose
+ok
+wait_image
+ok
+wait_map
+<class 'numpy.ndarray'>
+(4288, 4000, 0.05000000074505806, -100.0, -100.0)
+ok
+move_path_tosm_array_20260311_165917
+start
+ループ開始--enterで1秒後に開始[INFO] [1773215962.842628]: キー入力検出: 
+now
+2.0299170599274015 0.7121647718979943 -0.036454478064480676
+image_wait
+2160
+image_ok
+2160
+[INFO] [1773215967.180991]: call_openai_image_branches
+[INFO] [1773215971.650391]: ['straight']
+['straight']
+append
+[0, (2.021917059927291, 0.7201647718980041, -0.03945447806432979)]
+行き止まりなら0--enterで1秒後に開始[INFO] [1773215974.079678]: キー入力検出: 
+now
+2.0259170599272593 0.7201647718980069 -0.03845447806428595
+通路
+do_path1
+start call_openai_image
+通路は画像の正面に続いています。
+start call_openai_str
+1
+nowposition
+[2.0159170599271845, 0.7081647718980135, -0.039454478064184145]
+直進
+0--enterで移動停止--enterで1秒後に開始[INFO] [1773216039.999538]: キー入力検出: 
+now
+2.0319170599264282 0.72216477189808 -0.04045447806317018
+2.0319170599264154 0.7221647718980811 -0.03845447806315264
+DRIVETOPOINT 3031 683 -2
+start10s
+50
+障害物チェック、次の認識へ--enterで1秒後に開始[INFO] [1773216047.136313]: キー入力検出: 
+now
+3.0357083268597056 0.6949566312973104 0.05980503212651265
+障害物チェック
+0 data: False
+障害物なしok
+start
+ループ開始--enterで1秒後に開始[INFO] [1773216055.138370]: キー入力検出: 
+now
+3.0457083268596055 0.6909566312973193 0.05880503212664643
+image_wait
+2160
+image_ok
+2160
+[INFO] [1773216069.039872]: call_openai_image_branches
+[INFO] [1773216073.300354]: ['straight']
+['straight']
+append
+[1, (3.0697083268593763, 0.6869566312973394, 0.05680503212695218)]
+行き止まりなら0--enterで1秒後に開始[INFO] [1773216074.561970]: キー入力検出: 
+now
+3.0497083268593603 0.6869566312973409 0.061805032126974295
+通路
+do_path1
+start call_openai_image
+通路は画像のやや右方向へ続いています。
+start call_openai_str
+3
+nowposition
+[3.0477083268592833, 0.6889566312973476, 0.058805032127078084]
+右前
+-0.2618--enterで移動停止--enterで1秒後に開始[INFO] [1773216082.308113]: キー入力検出: 
+now
+3.0657083268592626 0.6889566312973494 0.05680503212710495
+3.0657083268592498 0.6849566312973505 0.057805032127122166
+DRIVETOPOINT 4044 482 -11
+start10s
+50
+障害物チェック、次の認識へ--enterで1秒後に開始[INFO] [1773216090.413692]: キー入力検出: 
+now
+3.9541846585590705 0.17686655898036815 0.03477664106075438
+障害物チェック
+0 data: False
+障害物なしok
+start
+ループ開始--enterで1秒後に開始[INFO] [1773216099.301723]: キー入力検出: 
+now
+3.9981846585590106 0.1168665589803719 0.017776641060894362
+image_wait
+2160
+image_ok
+2160
+[INFO] [1773216104.310233]: call_openai_image_branches
+[INFO] [1773216110.780260]: ['straight']
+['straight']
+append
+[2, (3.954184658558978, 0.15886655898037355, 0.03577664106106913)]
+行き止まりなら0--enterで1秒後に開始[INFO] [1773216110.928223]: キー入力検出: 
+now
+3.9541846585589773 0.15886655898037358 0.0357766410610709
+通路
+do_path1
+start call_openai_image
+通路は画像の正面に続いています。
+start call_openai_str
+1
+nowposition
+[3.9601846585589144, 0.17286655898037664, 0.03777664106117283]
+直進
+0--enterで移動停止--enterで1秒後に開始[INFO] [1773216122.868434]: キー入力検出: 
+now
+3.878184658558866 0.2508665589803784 0.06377664106126234
+3.932184658558855 0.16086655898037877 0.04777664106127831
+DRIVETOPOINT 4931 208 2
+start10s
+50
+障害物チェック、次の認識へ--enterで1秒後に開始[INFO] [1773216129.473637]: キー入力検出: 
+now
+4.841906050963297 0.22094163456423502 -0.10140003261889977
+障害物チェック
+0 data: False
+障害物なしok
+start
+ループ開始--enterで1秒後に開始[INFO] [1773216132.028034]: キー入力検出: 
+now
+4.848764165885027 0.2108213806142494 0.14278902362185136
+image_wait
+2160
+image_ok
+2160
+[INFO] [1773216134.895482]: call_openai_image_branches
+[INFO] [1773216139.449112]: ['straight']
+['straight']
+append
+[3, (4.844764165885029, 0.21082138061425312, 0.1417890236219763)]
+行き止まりなら0--enterで1秒後に開始[INFO] [1773216140.506556]: キー入力検出: 
+now
+4.832764165885029 0.19682138061425372 0.1417890236219941
+通路
+do_path1
+start call_openai_image
+通路は画像のやや右方向に続いています。
+start call_openai_str
+3
+nowposition
+[4.85476416588503, 0.2068213806142569, 0.14078902362209678]
+右前
+-0.2618--enterで移動停止--enterで1秒後に開始[INFO] [1773216146.832274]: キー入力検出: 
+now
+4.84476416588503 0.206821380614257 0.14078902362210033
+4.83076416588503 0.2068213806142575 0.14578902362211707
+DRIVETOPOINT 5824 91 -6
+start10s
+障害物あるので停止
+24
+障害物チェック、次の認識へ--enterで1秒後に開始[INFO] [1773216155.072872]: キー入力検出: 
+now
+5.680376745752667 0.09398248449122429 -0.044463677997367314
+障害物チェック
+0 data: True
+障害物あるので戻る
+linear: 
+  x: -0.1
+  y: 0.0
+  z: 0.0
+angular: 
+  x: 0.0
+  y: 0.0
+  z: 0.0--enterで移動停止、enterで再開--enterで1秒後に開始[INFO] [1773216158.578482]: キー入力検出: 
+now
+5.676376745752667 0.1119824844912243 -0.0424636779973089
+start10s
+[INFO] [1773216169.767815]: 10秒経過
+停止
+4.7097498245318565 0.13358938792268016 -0.043275579022018534
+DRIVETOPOINT 4854 206 8
+元の位置へ戻った--enterで1秒後に開始[INFO] [1773216204.859601]: キー入力検出: 
+now
+4.6486394489805765 0.08734487548080291 0.26281487545413357
+直進
+0--enterで移動停止--enterで1秒後に開始[INFO] [1773216208.277013]: キー入力検出: 
+now
+4.658639448980576 0.10334487548080293 0.262814875454193
+4.668639448980576 0.11334487548080294 0.2668148754542103
+DRIVETOPOINT 5633 377 15
+start10s
+50
+障害物チェック、次の認識へ--enterで1秒後に開始[INFO] [1773216215.473782]: キー入力検出: 
+now
+5.66547595188148 0.39729849087730035 0.26881079222938786
+障害物チェック
+0 data: False
+障害物なしok
+start
+ループ開始--enterで1秒後に開始[INFO] [1773216223.601209]: キー入力検出: 
+now
+5.6534759518814806 0.41929849087730037 0.2708107922295236
+image_wait
+2160
+image_ok
+2160
+[INFO] [1773216238.296473]: call_openai_image_branches
+[INFO] [1773216244.356781]: ['straight', 'right']
+['straight', 'right']
+append
+[4, (5.659475951881482, 0.40529849087730035, 0.26981079222987137)]
+行き止まりなら0--enterで1秒後に開始[INFO] [1773216260.918210]: キー入力検出: 
+now
+5.659475951881483 0.39529849087730035 0.2688107922301543
+分岐
+left
+do_path1
+start call_openai_image
+左の通路は画像の「やや左」方向へ続いています。
+start call_openai_str
+2
+nowposition
+[5.659475951881483, 0.39529849087730035, 0.26981079223025944]
+左前
+0.2618--enterで移動停止--enterで1秒後に開始[INFO] [1773216289.912979]: キー入力検出: 
+now
+5.663475951881485 0.40329849087730035 0.2668107922306431
+5.643475951881485 0.38329849087730034 0.2668107922306627
+DRIVETOPOINT 6506 887 30
+start10s
+50
+障害物チェック、次の認識へ--enterで1秒後に開始/home/robovie/catkin_ws/src/ros_class_yoshizawa/src/move_around_tosm.py:112: DeprecationWarning: The binary mode of fromstring is deprecated, as it behaves surprisingly on unicode inputs. Use frombuffer instead
+  np_arr = np.fromstring(msg.data, np.uint8)
+[INFO] [1773216297.875349]: キー入力検出: 
+now
+6.516163249781356 0.901707005352965 0.5002947841066481
+障害物チェック
+0 data: False
+障害物なしok
+image_wait
+2160
+image_ok
+2160
+[INFO] [1773216301.329427]: call_openai_image_branches
+[INFO] [1773216305.740249]: ['right']
+['right']
+分岐終了
+/home/robovie/catkin_ws/src/ros_class_yoshizawa/src/move_around_tosm.py:112: DeprecationWarning: The binary mode of fromstring is deprecated, as it behaves surprisingly on unicode inputs. Use frombuffer instead
+  np_arr = np.fromstring(msg.data, np.uint8)
+/home/robovie/catkin_ws/src/ros_class_yoshizawa/src/move_around_tosm.py:112: DeprecationWarning: The binary mode of fromstring is deprecated, as it behaves surprisingly on unicode inputs. Use frombuffer instead
+  np_arr = np.fromstring(msg.data, np.uint8)
+Traceback (most recent call last):
+  File "/home/robovie/catkin_ws/src/ros_class_yoshizawa/src/move_around_tosm.py", line 1397, in <module>
+    before_ind=cou
+NameError: name 'cou' is not defined
+/home/robovie/catkin_ws/src/ros_class_yoshizawa/src/move_around_tosm.py:112: DeprecationWarning: The binary mode of fromstring is deprecated, as it behaves surprisingly on unicode inputs. Use frombuffer instead
+  np_arr = np.fromstring(msg.data, np.uint8)

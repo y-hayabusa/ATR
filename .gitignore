@@ -1,0 +1,25 @@
+# ROS
+build/
+devel/
+log/
+
+# python
+__pycache__/
+*.pyc
+
+# bag file
+*.bag
+
+# numpy
+*.npy
+*.npz
+
+# large model
+*.pth
+
+# images
+*.png
+*.jpg
+
+# Windows
+*:Zone.Identifier

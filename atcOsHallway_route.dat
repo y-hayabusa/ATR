@@ -1,0 +1,49 @@
+# Data Format: Header Xcoor Ycoor e1_t e2_t..enum_t e1_l e2_l..enum_l 
+# Header:            id_type_enum_x_x_x_x 
+    # id:	     node unique id 1~n
+    # type:  	     Type of node:   H-> Hallway  E->Entrance  S->Inside a Store..........
+    # enum:  	     Edge Number (connections of a node) 
+    # lnum:  	     Landmark Number
+    # x:     	     For future use
+    # x:     	     For future use
+    # x:     	     For future use
+    # x:      	     For future use
+# Xcoor:     	     node X coordinate
+# Ycoor:             node Y coordinate 
+# e1_t e2_t..enum_t: reading information of node connections 'e' is the edge number to which there is a connection '_' and 'c' is the classification of the edge: 
+    # 'e'->end of corridor, 'p'->path, 'i'-> in edge for a buiding, 'o' -> out edge for a building, 'u' -> up to stair, 'd' -> down to stair
+# e1_l e2_l..enum_l: reading information of landmarks "e_L" 'e' is the edge number in which the landmark is  and 'L' is the landmark name
+
+#SAMPLE LINE: 
+#7_H_2_1_x_x_x_x 350 323 3_p 5_e 3_StoreName
+
+
+2024_6_25
+Number of Nodes: 26
+
+0_H_2_0_x_x_x_x 4040 309 1_p 18_p
+1_H_3_0_x_x_x_x 7368 621 0_p 2_p 14_p
+2_H_2_0_x_x_x_x 11158 403 1_p 3_p
+3_H_2_0_x_x_x_x 13471 -845 2_p 4_p
+4_H_2_0_x_x_x_x 17700 -1774 3_p 5_p
+5_H_2_0_x_x_x_x 20475 -2643 4_p 6_p
+6_H_2_0_x_x_x_x 23427 -3219 20_p 5_p
+7_H_2_0_x_x_x_x 28465 -2763 20_p 8_p
+8_H_2_0_x_x_x_x 33841 -2065 7_p 9_p
+9_H_2_0_x_x_x_x 36429 -1140 8_p 10_p
+10_H_2_0_x_x_x_x 38322 -187 24_p 9_p
+11_H_2_0_x_x_x_x 41877 2098 24_p 25_p
+12_H_3_0_x_x_x_x 50988 6435 16_p 17_p 13_p
+13_H_2_0_x_x_x_x 53026 6524 23_p 12_p
+14_H_2_0_x_x_x_x 7335 3949 1_p 19_p
+15_H_1_0_x_x_x_x 59598 8188 23_p
+16_H_3_0_x_x_x_x 48194 6589 17_p 21_p 12_p
+17_H_3_0_x_x_x_x 49609 9171 16_p 22_p 12_p
+18_H_1_0_x_x_x_x -811 489 0_p
+19_H_1_0_x_x_x_x 6652 6454 14_p
+20_H_2_0_x_x_x_x 25980 -3105 6_p 7_p
+21_H_2_0_x_x_x_x 45816 5162 16_p 25_p
+22_H_1_0_x_x_x_x 48658 12539 17_p
+23_H_2_0_x_x_x_x 57614 8077 13_p 15_p
+24_H_2_0_x_x_x_x 39968 775 10_p 11_p
+25_H_2_0_x_x_x_x 43774 3606 21_p 11_p

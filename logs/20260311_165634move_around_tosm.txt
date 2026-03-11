@@ -1,0 +1,11 @@
+wait_pose
+ok
+wait_image
+ok
+wait_map
+<class 'numpy.ndarray'>
+(4288, 4000, 0.05000000074505806, -100.0, -100.0)
+ok
+move_path_tosm_array_20260311_165642.npy
+start
+ループ開始--enterで1秒後に開始
